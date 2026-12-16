@@ -178,7 +178,7 @@ function initializeJourney(collection) {
     const description = makeElement("p", null, item.caption);
     description.append(" ", makeElement("strong", null, item.impact));
     const read = makeElement("a", "editorial-link", "How I approached it");
-    read.href = `portfolio.html#${id}`;
+    read.href = `/portfolio#${id}`;
     read.dataset.case = id;
     read.setAttribute("aria-label", `How I approached it: ${item.name}`);
 
