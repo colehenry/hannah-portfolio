@@ -251,17 +251,23 @@ button:disabled { cursor: default; }
 }
 
 @media (max-width: 33rem) {
-  :root { --header-height: 6.25rem; }
-  .nav { flex-wrap: wrap; gap: .25rem; padding-block: .55rem .55rem; }
-  .wordmark { font-size: 1.65rem; gap: .55rem; }
-  .wordmark img { width: 2.15rem; }
-  .nav-links { width: 100%; gap: 1.05rem; }
-  .nav-links > a:not(.download) { display: inline-flex; align-items: center; min-height: 2.75rem; }
-  .nav-links .download { margin-left: auto; min-height: 2.75rem; }
+  :root { --header-height: 3.5rem; }
+  .nav { min-height: 3.5rem; gap: .5rem; }
+  .wordmark { min-width: 0; min-height: 2.75rem; gap: clamp(.25rem, 1.4vw, .55rem); font-size: clamp(1rem, 4.8vw, 1.5rem); }
+  .wordmark img { flex: none; width: clamp(1.45rem, 6.5vw, 2.05rem); }
+  .wordmark span { overflow: hidden; text-overflow: ellipsis; }
+  .nav-links { flex: none; gap: clamp(.5rem, 1.65vw, 1rem); font-size: .8125rem; }
+  .nav-links > a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .nav-links .download { padding-inline: .5rem; font-size: inherit; }
 }
 
 @media (max-width: 23rem) {
   .shell { width: calc(100% - 1.5rem); }
+}
+
+@media (max-width: 21rem) {
+  .nav { width: calc(100% - 1rem); }
+  .nav, .nav-links { gap: .375rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
