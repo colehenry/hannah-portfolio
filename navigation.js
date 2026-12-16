@@ -8,15 +8,14 @@ measureHeader();
 new ResizeObserver(measureHeader).observe(siteHeader);
 
 const cover = document.querySelector("#intro");
-const worksIntro = document.querySelector(".journey-intro");
+const portfolioBar = document.querySelector(".portfolio-bar");
 
-if (cover && worksIntro) {
+if (cover && portfolioBar) {
   const page = document.documentElement;
   const themeColor = document.querySelector('meta[name="theme-color"]');
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const fullPortfolio = portfolioBar.querySelector(".journey-heading a");
   let coverEnd;
-  let worksIntroEnd;
-  let navOpacity = 0;
+  let navigationStart;
 
   function updateScroll() {
     const scrollTop = window.scrollY;
@@ -26,27 +25,23 @@ if (cover && worksIntro) {
       themeColor.content = getComputedStyle(page).backgroundColor;
     }
 
-    const distancePastIntro = Math.max(0, scrollTop - worksIntroEnd);
-    const opacity = reducedMotion.matches
-      ? Number(distancePastIntro > 0)
-      : Math.min(1, distancePastIntro / 56);
-    if (opacity === navOpacity) return;
-    navOpacity = opacity;
-    siteHeader.style.setProperty("--nav-opacity", opacity);
-    siteHeader.inert = opacity === 0;
+    const showNavigation = scrollTop >= navigationStart;
+    if (portfolioBar.classList.contains("shows-navigation") === showNavigation) return;
+    portfolioBar.classList.toggle("shows-navigation", showNavigation);
+    siteHeader.inert = !showNavigation;
+    fullPortfolio.inert = showNavigation;
   }
 
   function measureSections() {
     coverEnd = cover.getBoundingClientRect().bottom + window.scrollY;
-    worksIntroEnd = worksIntro.getBoundingClientRect().bottom + window.scrollY;
+    navigationStart = coverEnd + portfolioBar.offsetHeight / 2;
     updateScroll();
   }
 
   measureSections();
   const sectionObserver = new ResizeObserver(measureSections);
   sectionObserver.observe(cover);
-  sectionObserver.observe(worksIntro);
-  reducedMotion.addEventListener("change", updateScroll);
+  sectionObserver.observe(portfolioBar);
   window.addEventListener("scroll", updateScroll, { passive: true });
   window.addEventListener("pageshow", measureSections);
 }
