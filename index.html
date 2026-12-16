@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ea">
+  <meta name="description" content="Hannah Kierszenbaum’s portfolio and CV. Brand strategy, cultural marketing, and audience growth.">
+  <title>Hannah Kierszenbaum · Portfolio &amp; CV</title>
+  <link rel="icon" href="assets/hannah-sketch.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></symbol>
+    <symbol id="icon-slide" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 15h6"/></symbol>
+    <symbol id="icon-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+    <symbol id="icon-prev" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+    <symbol id="icon-next" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+    <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4.5 4.5M8 10.5h5m-2.5-2.5v5"/></symbol>
+    <symbol id="icon-record" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M6 12a6 6 0 0 1 6-6m6 6a6 6 0 0 1-6 6"/></symbol>
+    <symbol id="icon-school" viewBox="0 0 24 24"><path d="M3 9h18L12 4 3 9Zm2 11h14M7 12v5m5-5v5m5-5v5"/></symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><ellipse cx="12" cy="12" rx="4" ry="9"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 3c0 6-3 9-9 9 6 0 9 3 9 9 0-6 3-9 9-9-6 0-9-3-9-9Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="wordmark" href="#top">
+        <img src="assets/hannah-sketch.png" alt="" width="43" height="38">
+        <span>Hannah Kierszenbaum</span>
+      </a>
+      <div class="nav-links">
+        <a class="section-link" href="#work">Work</a>
+        <a class="section-link" href="#cv">CV</a>
+        <a class="contact-start" href="https://www.linkedin.com/in/hannah-kierszenbaum-46baa8166">LinkedIn</a>
+        <a href="mailto:hannahbrier1@gmail.com">Email</a>
+        <a class="download" href="assets/hannah-kierszenbaum-cv.pdf" download>
+          <svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg> Download CV
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="shell">
+    <div class="opening">
+      <section class="intro" aria-labelledby="headline">
+        <p class="eyebrow">Brand strategy &amp; cultural marketing</p>
+        <h1 id="headline">Building brands<br class="desktop-break"> from the <em>inside out.<img src="assets/handwritten-underline.png" alt="" width="490" height="43"></em></h1>
+        <p class="intro-copy">I’m Hannah, a brand strategist with six years in entertainment. I bring consumer insight and creative instinct together to build brands that resonate across cultures.</p>
+        <a class="text-link" href="#cv">Read my CV</a>
+      </section>
+
+      <section class="work" id="work" aria-labelledby="work-title">
+        <div class="work-heading">
+          <h2 id="work-title" tabindex="-1">Selected work</h2>
+          <div class="mode-switch interactive" role="group" aria-label="Portfolio view" hidden>
+            <button id="slides-mode" type="button" aria-controls="reader" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#icon-slide"/></svg> Slides</button>
+            <button id="browse-mode" type="button" aria-controls="browse" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-grid"/></svg> Browse</button>
+          </div>
+        </div>
+        <div id="reader">
+          <div class="slide-frame" id="slide-frame">
+            <img id="slide-image" src="assets/slides/01.webp" width="1920" height="1080" alt="Portfolio cover. Hannah Kierszenbaum, selected work 2020–2026." fetchpriority="high" draggable="false">
+          </div>
+          <div class="slide-toolbar interactive" hidden>
+            <div class="slide-pagination" role="group" aria-label="Slide navigation">
+              <button class="icon-button" id="previous" type="button" aria-label="Previous slide" disabled><svg class="icon" aria-hidden="true"><use href="#icon-prev"/></svg></button>
+              <button class="icon-button" id="next" type="button" aria-label="Next slide"><svg class="icon" aria-hidden="true"><use href="#icon-next"/></svg></button>
+              <span class="slide-count" id="slide-count" role="status">01 / 24</span>
+            </div>
+            <div class="slide-options">
+              <button id="toggle-notes" class="quiet-button" type="button" aria-controls="slide-notes" aria-expanded="false">Slide notes</button>
+              <button id="full-screen" class="quiet-button" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg> Full screen</button>
+            </div>
+          </div>
+          <div id="slide-notes" class="slide-notes" hidden></div>
+        </div>
+        <ol id="browse" class="browse-grid" aria-label="All 24 slides" hidden></ol>
+      </section>
+    </div>
+
+    <section class="cases interactive" id="case-studies" aria-labelledby="cases-title" hidden>
+      <h2 id="cases-title">Case studies</h2>
+      <div class="case-grid">
+        <button type="button" class="case" data-slide="4">
+          <img src="assets/cases/sienna-spiro.webp" alt="" width="520" height="283">
+          <span>Sienna Spiro</span><svg class="icon" aria-hidden="true"><use href="#icon-next"/></svg>
+        </button>
+        <button type="button" class="case" data-slide="10">
+          <img src="assets/cases/le-sserafim.webp" alt="" width="520" height="283">
+          <span>LE SSERAFIM</span><svg class="icon" aria-hidden="true"><use href="#icon-next"/></svg>
+        </button>
+        <button type="button" class="case" data-slide="15">
+          <img src="assets/cases/54-ultra.webp" alt="" width="520" height="283">
+          <span>54 Ultra</span><svg class="icon" aria-hidden="true"><use href="#icon-next"/></svg>
+        </button>
+        <button type="button" class="case" data-slide="19">
+          <img src="assets/cases/devon-again.webp" alt="" width="520" height="283">
+          <span>Devon Again</span><svg class="icon" aria-hidden="true"><use href="#icon-next"/></svg>
+        </button>
+        <button type="button" class="case" data-slide="21">
+          <img src="assets/cases/olivia-rodrigo.webp" alt="" width="520" height="283">
+          <span>Olivia Rodrigo</span><svg class="icon" aria-hidden="true"><use href="#icon-next"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <section class="cv" id="cv" aria-labelledby="cv-title">
+      <div class="cv-heading">
+        <div>
+          <p class="eyebrow">Curriculum vitae</p>
+          <h2 id="cv-title">Experience &amp; education</h2>
+        </div>
+        <a class="download outline" href="assets/hannah-kierszenbaum-cv.pdf" download><svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg> Download PDF</a>
+      </div>
+      <p class="cv-intro">I develop distinctive identities, translate consumer insights into creative strategy, and lead integrated campaigns from concept to execution.</p>
+
+      <div class="cv-grid">
+        <div class="experience">
+          <h3 class="cv-label">Experience</h3>
+          <article class="cv-entry">
+            <div class="entry-heading">
+              <span class="cv-icon"><svg class="icon" aria-hidden="true"><use href="#icon-record"/></svg></span>
+              <div><h4>Interscope Records</h4><p>Universal Music Group · Santa Monica, CA</p></div>
+              <p class="entry-dates">Oct 2025 – Nov 2026</p>
+            </div>
+            <p class="job-role">Manager, Pop/Rock Marketing</p>
+            <ul>
+              <li>Led integrated brand and marketing strategy across about 15 projects, partnering with artists and management and aligning teams on label-wide campaigns.</li>
+              <li>Built 54 Ultra’s audience acquisition strategy. The artist generated 154M+ global streams and grew from 1.9M to 20M+ monthly Spotify listeners in under nine months.</li>
+              <li>Developed positioning and platform pitches that secured VEVO DSCVR Artists to Watch 2027 selections for 54 Ultra and Devon Again.</li>
+              <li>Co-managed Olivia Rodrigo’s multimillion-dollar third-album campaign, which reached No. 1 on the Billboard 200, 4.22B+ global streams, and 1.98M+ US album-equivalent units.</li>
+              <li>Developed and presented a 2027 brand expansion proposal for LE SSERAFIM to senior Korean management, bringing US consumer insights into global creative planning.</li>
+            </ul>
+          </article>
+          <article class="cv-entry">
+            <div class="entry-heading">
+              <span class="cv-icon"><svg class="icon" aria-hidden="true"><use href="#icon-record"/></svg></span>
+              <div><h4>Capitol Records</h4><p>Universal Music Group · Hollywood, CA</p></div>
+              <p class="entry-dates">2020 – 2025</p>
+            </div>
+            <ul class="role-list" aria-label="Roles at Capitol Records">
+              <li>Marketing Manager (2025)</li>
+              <li>Senior Marketing Coordinator (2024)</li>
+              <li>Marketing Coordinator (2022–2024)</li>
+              <li>Finance Assistant (2020–2022)</li>
+            </ul>
+            <ul>
+              <li>Developed Sienna Spiro’s foundational positioning and eight-pillar artist identity across content, visual direction, fashion, live performance, and community.</li>
+              <li>Conceived a UK vintage-cinema EP launch, championed brand-aligned partnerships, and led cross-functional marketing through growth to 7.8M+ monthly Spotify listeners.</li>
+              <li>Led general-market strategy and the campaign for Josiah Queen’s <em>Mt. Zion</em>, which reached No. 1 on Billboard’s Top Christian Albums chart, with 647M+ global streams and 23 Spotify Viral 50 placements across 19 countries.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="cv-aside">
+          <section class="cv-detail">
+            <h3 class="cv-label"><span class="cv-icon"><svg class="icon" aria-hidden="true"><use href="#icon-school"/></svg></span> Education</h3>
+            <h4>Brown University</h4>
+            <p>A.B., Cognitive Neuroscience &amp; German Studies · 2020</p>
+          </section>
+          <section class="cv-detail">
+            <h3 class="cv-label"><span class="cv-icon"><svg class="icon" aria-hidden="true"><use href="#icon-globe"/></svg></span> Languages</h3>
+            <dl class="language-list">
+              <div><dt>English</dt><dd>Native</dd></div>
+              <div><dt>French</dt><dd>Native</dd></div>
+              <div><dt>Spanish</dt><dd>Professional</dd></div>
+              <div><dt>German</dt><dd>Professional</dd></div>
+            </dl>
+          </section>
+          <section class="cv-detail">
+            <h3 class="cv-label"><span class="cv-icon"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg></span> Core expertise</h3>
+            <ul class="expertise">
+              <li>Brand development, positioning &amp; messaging</li>
+              <li>Creative strategy &amp; concept development</li>
+              <li>Visual direction</li>
+              <li>Consumer insights &amp; audience segmentation</li>
+              <li>Go-to-market strategy &amp; execution</li>
+              <li>Strategic brand &amp; talent partnerships</li>
+              <li>Cultural marketing &amp; community development</li>
+              <li>Audience growth &amp; market expansion</li>
+              <li>Cross-functional leadership</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>Hannah Kierszenbaum · Los Angeles, CA</span>
+      <a href="mailto:hannahbrier1@gmail.com">hannahbrier1@gmail.com</a>
+    </div>
+  </footer>
+
+  <dialog id="presentation" class="presentation" aria-labelledby="presentation-title">
+    <div class="presentation-top">
+      <h2 id="presentation-title">Selected work</h2>
+      <div>
+        <button class="quiet-button" id="zoom-slide" type="button" aria-controls="presentation-stage" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-zoom"/></svg> Zoom</button>
+        <button class="icon-button" id="close-presentation" type="button" aria-label="Close full screen" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+      </div>
+    </div>
+    <div id="presentation-stage" class="presentation-stage">
+      <img id="presentation-image" width="1920" height="1080" alt="" draggable="false">
+    </div>
+    <div class="presentation-bottom" role="group" aria-label="Presentation navigation">
+      <button class="icon-button" id="presentation-previous" type="button" aria-label="Previous slide"><svg class="icon" aria-hidden="true"><use href="#icon-prev"/></svg></button>
+      <span class="slide-count" id="presentation-count" role="status">01 / 24</span>
+      <button class="icon-button" id="presentation-next" type="button" aria-label="Next slide"><svg class="icon" aria-hidden="true"><use href="#icon-next"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
