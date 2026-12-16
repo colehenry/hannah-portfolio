@@ -8,6 +8,7 @@
   <title>Hannah Kierszenbaum · Portfolio &amp; CV</title>
   <link rel="icon" href="assets/hannah-sketch.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
+  <script src="navigation.js" defer></script>
   <script src="portfolio.js" defer></script>
 </head>
 <body id="top">
@@ -37,27 +38,17 @@
 
   <main id="main">
     <section class="hero shell" id="intro" aria-labelledby="headline">
-      <div class="hero-lead">
-        <h1 id="headline"><img src="assets/hannah-name.png" alt="Hannah Kierszenbaum" width="1842" height="195"></h1>
-        <p class="hero-tagline">I build brands<br> from the <em>inside out.<img src="assets/handwritten-underline.png" alt="" width="490" height="43"></em></p>
-        <div class="hero-actions">
-          <a class="editorial-link" href="#portfolio">Selected Works</a>
-          <a class="editorial-link" href="#cv">My CV</a>
+      <h1 id="headline"><img src="assets/hannah-name.png" alt="Hannah Kierszenbaum" width="1842" height="195"></h1>
+      <p class="hero-tagline">I build brands from the <em>inside out.<img src="assets/handwritten-underline.png" alt="" width="490" height="43"></em></p>
+      <div class="hero-orbit">
+        <div class="hero-mark">
+          <img src="assets/hannah-sketch.png" alt="My hand-drawn self-portrait" width="240" height="207">
         </div>
-      </div>
-      <div class="hero-collage" id="hero-collage">
-        <button class="collage-card collage-portrait" type="button" aria-expanded="false" aria-controls="hero-note" data-note="about">
-          <img src="assets/hannah-portrait.webp" alt="" width="503" height="674" fetchpriority="high">
-          <span>About me</span>
-        </button>
-        <button class="collage-card collage-sketch" type="button" aria-expanded="false" aria-controls="hero-note" data-note="approach">
-          <img src="assets/hannah-sketch.png" alt="" width="240" height="207">
-          <span>How I work</span>
-        </button>
-        <div class="hero-note" id="hero-note" hidden>
-          <p id="hero-note-text" aria-live="polite"></p>
-          <button class="icon-button" id="close-hero-note" type="button" aria-label="Close note"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
-        </div>
+        <ul class="hero-disciplines" role="list" aria-label="My areas of work">
+          <li>Brand positioning</li>
+          <li>Creative direction</li>
+          <li>Audience growth</li>
+        </ul>
       </div>
     </section>
 
@@ -77,9 +68,12 @@
 
     <section class="cv shell" id="cv" aria-labelledby="cv-title">
       <div class="cv-heading">
-        <div>
-          <p class="eyebrow">My CV</p>
-          <h2 id="cv-title">Experience &amp; education</h2>
+        <div class="cv-title">
+          <img src="assets/hannah-portrait.webp" alt="Portrait of Hannah Kierszenbaum" width="503" height="674" loading="lazy">
+          <div>
+            <p class="eyebrow">My CV</p>
+            <h2 id="cv-title">Experience &amp; education</h2>
+          </div>
         </div>
         <a class="download outline" href="assets/hannah-kierszenbaum-cv.pdf" download><svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg> Download PDF</a>
       </div>
