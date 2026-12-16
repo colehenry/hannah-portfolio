@@ -4,7 +4,7 @@ const cases = {
     palette: "tan",
     lines: ["Vulnerability", "is communal."],
     artAlt: "Sienna Spiro singing into a microphone under an amber spotlight",
-    caption: "I helped shape Sienna’s artist identity as she reached",
+    caption: "I helped shape Sienna’s artist identity and grow her audience to",
     impact: "7.8M+ monthly Spotify listeners.",
     beats: [
       "I saw that fans were using Sienna’s songs to sing through heartbreak together.",
@@ -17,8 +17,8 @@ const cases = {
     palette: "blue",
     lines: ["Five identities.", "New communities.", "One global brand."],
     artAlt: "Hannah’s diagram connects the interests of five group members to one shared identity",
-    caption: "I brought US fan insights into a proposal for",
-    impact: "2027 global brand planning.",
+    caption: "I mapped each member’s personality to a different fan community,",
+    impact: "from gaming and wellness to fashion and pop culture.",
     beats: [
       "I saw at the LA show that fans connected with each member’s personality as much as with the group’s music.",
       "I proposed ways for each member to reach a different community while keeping the group’s identity of fearlessness at the center.",
@@ -43,8 +43,8 @@ const cases = {
     palette: "tan",
     lines: ["Giving fans", "permission", "to be weird."],
     artAlt: "Devon Again with blue hair in front of a backdrop of silver stars",
-    caption: "I shaped the positioning and pitched Devon for",
-    impact: "VEVO DSCVR Artists to Watch.",
+    caption: "I turned Devon’s unfiltered honesty into a creative direction called",
+    impact: "“up gross & personal.”",
     beats: [
       "I saw how much Devon’s fans connected with her willingness to be strange, direct, and vulnerable.",
       "I coined “up gross & personal” to give her team and partners a creative direction they could use.",

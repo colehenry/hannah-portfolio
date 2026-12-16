@@ -48,7 +48,6 @@ button:disabled { cursor: default; }
 :where(a, button, select, [tabindex]):focus-visible { outline: 2px solid var(--red); outline-offset: 4px; }
 [hidden], .icon-library { display: none !important; }
 :where(#main, #cv, .deck-chapter) { scroll-margin-top: calc(var(--header-height) + .9rem); }
-#portfolio { scroll-margin-top: var(--header-height); }
 
 .shell { width: min(100% - 7rem, 78rem); margin-inline: auto; }
 .icon { flex: none; display: inline-block; width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
@@ -56,6 +55,11 @@ button:disabled { cursor: default; }
 .skip-link:focus { transform: none; }
 
 .site-header { position: sticky; top: 0; z-index: 5; border-bottom: 1px solid var(--line); background: var(--paper); }
+.site-header--after-intro { position: fixed; inset: 0 0 auto; border-color: transparent; background: transparent; }
+.site-header--after-intro::before { content: ""; position: absolute; z-index: -1; inset: 0; border-bottom: 1px solid var(--line); background: var(--paper); opacity: min(1, calc(var(--nav-opacity, 0) * 4)); }
+.site-header--after-intro .nav { opacity: var(--nav-opacity, 0); }
+.site-header--after-intro[inert] { visibility: hidden; }
+.site-header--after-intro:has(:focus-visible)::before, .site-header--after-intro .nav:has(:focus-visible) { opacity: 1; }
 .nav { min-height: 4.7rem; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; }
 .wordmark { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; font: 1.75rem/1 var(--serif); white-space: nowrap; }
 .wordmark img { width: 2.55rem; height: auto; display: block; }
@@ -85,11 +89,6 @@ button:disabled { cursor: default; }
 .hero-portfolio-link { display: inline-flex; justify-content: center; align-items: center; min-height: 2.75rem; padding: .3rem .92rem; border-radius: .16rem; background: var(--deck-tan); color: var(--red-dark); font-weight: 650; text-decoration: none; }
 .hero-portfolio-link:hover { background: #fff9ed; color: #6c1d26; }
 .hero a:focus-visible { outline-color: #fff4df; }
-.hero-next { position: absolute; right: max(.42rem, env(safe-area-inset-right)); bottom: max(.48rem, env(safe-area-inset-bottom)); display: grid; place-items: center end; width: 2.75rem; height: 2.75rem; color: inherit; text-decoration: none; }
-.hero-next kbd { display: grid; place-items: center; width: 1.72rem; height: 1.72rem; border: 1px solid #fff4df96; border-radius: 50%; background: #fff4df19; box-shadow: inset 0 1px #fff4df24; }
-.hero-next .icon { width: .94rem; height: .94rem; stroke-width: 2.5; }
-.hero-next:hover { color: inherit; }
-.hero-next:hover kbd { background: #fff4df; color: var(--red); }
 .editorial-link { display: inline-flex; align-items: center; min-height: 2.75rem; color: inherit; font: 600 1rem/1.2 var(--sans); text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: .28em; }
 .editorial-link:hover { text-decoration-thickness: 2px; }
 .hero .editorial-link:hover { color: #fff4df; }
