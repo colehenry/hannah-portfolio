@@ -201,24 +201,12 @@ function initializeJourney(collection) {
 }
 
 function initializeStories(dialog) {
-  const scrollArea = dialog.querySelector(".case-scroll");
+  const notes = dialog.querySelector(".case-notes");
   const title = dialog.querySelector("#case-title");
   const thumbnail = dialog.querySelector("#case-thumbnail");
   const story = dialog.querySelector("#case-story");
   const portfolio = dialog.querySelector("#case-portfolio");
-  const icons = ["flag", "connect", "result"];
   let opener;
-
-  function caseIcon(name, className) {
-    const namespace = "http://www.w3.org/2000/svg";
-    const svg = document.createElementNS(namespace, "svg");
-    const use = document.createElementNS(namespace, "use");
-    svg.setAttribute("class", className);
-    svg.setAttribute("aria-hidden", "true");
-    use.setAttribute("href", `#icon-${name}`);
-    svg.append(use);
-    return svg;
-  }
 
   function openStory(id, link) {
     const item = cases[id];
@@ -229,17 +217,16 @@ function initializeStories(dialog) {
     image.alt = "";
     image.src = `assets/cases/${id}.webp`;
     thumbnail.replaceChildren(image);
-    story.replaceChildren(...item.beats.map((beat, index) => {
+    story.replaceChildren(...item.beats.map((beat) => {
       const step = makeElement("li", "case-step");
       const mark = makeElement("span", "case-step-mark");
-      mark.append(caseIcon(icons[index], "icon"));
+      mark.setAttribute("aria-hidden", "true");
       step.append(mark, makeElement("p", null, beat));
-      if (index < item.beats.length - 1) step.append(caseIcon("step-arrow", "icon case-step-arrow"));
       return step;
     }));
     portfolio.href = link.href;
     dialog.showModal();
-    scrollArea.scrollTop = 0;
+    notes.scrollTop = 0;
   }
 
   document.querySelectorAll("[data-case]").forEach((link) => {
