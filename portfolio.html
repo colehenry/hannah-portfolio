@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ea">
+  <meta name="description" content="Explore Hannah Kierszenbaum’s complete portfolio of brand strategy and cultural marketing case studies.">
+  <title>Portfolio · Hannah Kierszenbaum</title>
+  <link rel="icon" href="assets/hannah-sketch.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></symbol>
+    <symbol id="icon-prev" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+    <symbol id="icon-next" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+    <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4.5 4.5M8 10.5h5m-2.5-2.5v5"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="wordmark" href="index.html">
+        <img src="assets/hannah-sketch.png" alt="" width="43" height="38">
+        <span>Hannah Kierszenbaum</span>
+      </a>
+      <div class="nav-links">
+        <a href="https://www.linkedin.com/in/hannah-kierszenbaum-46baa8166">LinkedIn</a>
+        <a href="mailto:hannahbrier1@gmail.com">Email</a>
+        <a class="download nav-cv" href="index.html#cv">CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="shell">
+    <header class="portfolio-header">
+      <div>
+        <p class="eyebrow">Brand strategy &amp; cultural marketing</p>
+        <h1>Portfolio</h1>
+      </div>
+      <p class="portfolio-period">2020–2026</p>
+    </header>
+
+    <div class="portfolio-layout" id="portfolio-reader">
+      <nav class="chapter-nav" aria-label="Portfolio chapters" hidden>
+        <div class="chapter-index">
+          <h2>Chapters</h2>
+          <ol id="chapter-links"></ol>
+        </div>
+        <div class="chapter-select">
+          <label for="chapter-picker">Jump to</label>
+          <select id="chapter-picker"></select>
+        </div>
+        <div class="reading-progress">
+          <progress id="portfolio-progress" value="1" max="24" aria-label="Slide position"></progress>
+          <span id="portfolio-count">01 / 24</span>
+        </div>
+      </nav>
+      <div id="portfolio-chapters" class="portfolio-chapters">
+        <noscript><p>Enable JavaScript to browse the full portfolio.</p></noscript>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>Hannah Kierszenbaum · Los Angeles, CA</span>
+      <a href="mailto:hannahbrier1@gmail.com">hannahbrier1@gmail.com</a>
+    </div>
+  </footer>
+
+  <dialog id="presentation" class="presentation" aria-labelledby="presentation-title">
+    <div class="presentation-top">
+      <h2 id="presentation-title">Portfolio</h2>
+      <div>
+        <button class="quiet-button" id="zoom-slide" type="button" aria-controls="presentation-stage" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-zoom"/></svg> Zoom</button>
+        <button class="icon-button" id="close-presentation" type="button" aria-label="Close full screen" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+      </div>
+    </div>
+    <div id="presentation-stage" class="presentation-stage">
+      <img id="presentation-image" width="1920" height="1080" alt="" draggable="false">
+    </div>
+    <div class="presentation-bottom" role="group" aria-label="Presentation navigation">
+      <button class="icon-button" id="presentation-previous" type="button" aria-label="Previous slide"><svg class="icon" aria-hidden="true"><use href="#icon-prev"/></svg></button>
+      <span class="slide-count" id="presentation-count" role="status">01 / 24</span>
+      <button class="icon-button" id="presentation-next" type="button" aria-label="Next slide"><svg class="icon" aria-hidden="true"><use href="#icon-next"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
