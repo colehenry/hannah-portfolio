@@ -2,7 +2,6 @@ const cases = {
   "sienna-spiro": {
     name: "Sienna Spiro",
     palette: "tan",
-    actionIcon: "spark",
     lines: ["Vulnerability", "is communal."],
     artAlt: "Sienna Spiro singing into a microphone under an amber spotlight",
     caption: "I helped shape Sienna’s artist identity as she reached",
@@ -16,7 +15,6 @@ const cases = {
   "le-sserafim": {
     name: "LE SSERAFIM",
     palette: "blue",
-    actionIcon: "globe",
     lines: ["Five identities.", "New communities.", "One global brand."],
     artAlt: "Hannah’s diagram connects the interests of five group members to one shared identity",
     caption: "I brought US fan insights into a proposal for",
@@ -30,7 +28,6 @@ const cases = {
   "54-ultra": {
     name: "54 Ultra",
     palette: "red",
-    actionIcon: "route",
     lines: ["Romance knows", "no borders."],
     artAlt: "Handwritten strategy notes: acquire, convert, deepen",
     caption: "I built the audience strategy as 54 Ultra grew from",
@@ -44,7 +41,6 @@ const cases = {
   "devon-again": {
     name: "Devon Again",
     palette: "tan",
-    actionIcon: "voice",
     lines: ["Giving fans", "permission", "to be weird."],
     artAlt: "Devon Again with blue hair in front of a backdrop of silver stars",
     caption: "I shaped the positioning and pitched Devon for",
@@ -58,7 +54,6 @@ const cases = {
   "olivia-rodrigo": {
     name: "Olivia Rodrigo",
     palette: "blue",
-    actionIcon: "layers",
     lines: ["Stopping the world", "for a campaign."],
     artAlt: "Olivia Rodrigo outdoors, surrounded by dancers in pale pink dresses",
     caption: "I co-managed the third-album launch that reached",
@@ -211,6 +206,7 @@ function initializeStories(dialog) {
   const thumbnail = dialog.querySelector("#case-thumbnail");
   const story = dialog.querySelector("#case-story");
   const portfolio = dialog.querySelector("#case-portfolio");
+  const icons = ["flag", "connect", "result"];
   let opener;
 
   function caseIcon(name, className) {
@@ -226,8 +222,6 @@ function initializeStories(dialog) {
 
   function openStory(id, link) {
     const item = cases[id];
-    const labels = ["What I saw", "What I did", "What followed"];
-    const icons = ["eye", item.actionIcon, "flag"];
     opener = link;
     dialog.dataset.case = id;
     title.textContent = item.name;
@@ -238,10 +232,8 @@ function initializeStories(dialog) {
     story.replaceChildren(...item.beats.map((beat, index) => {
       const step = makeElement("li", "case-step");
       const mark = makeElement("span", "case-step-mark");
-      const copy = makeElement("div", "case-step-copy");
       mark.append(caseIcon(icons[index], "icon"));
-      copy.append(makeElement("h3", null, labels[index]), makeElement("p", null, beat));
-      step.append(mark, copy);
+      step.append(mark, makeElement("p", null, beat));
       if (index < item.beats.length - 1) step.append(caseIcon("step-arrow", "icon case-step-arrow"));
       return step;
     }));
