@@ -185,12 +185,7 @@ button:disabled { cursor: default; }
 }
 
 /* Original deck */
-.deck { width: min(100% - clamp(1.4rem, 6vw, 6rem), 72rem); margin-inline: auto; padding-bottom: clamp(2.75rem, 5vw, 5rem); }
-.deck-header { padding-block: clamp(1.25rem, 3.9vw, 3.05rem) clamp(.9rem, 2.5vw, 1.55rem); text-align: center; }
-.deck-header h1 { font: 400 clamp(2.7rem, 5.65vw, 5.1rem)/1 var(--serif); letter-spacing: -.035em; }
-.deck-index { display: flex; flex-wrap: wrap; justify-content: center; gap: .08rem clamp(.55rem, 1.6vw, 1.2rem); margin-top: .5rem; padding-bottom: .4rem; border-bottom: 1px solid var(--line); }
-.deck-index a { display: inline-flex; align-items: center; min-height: 2.25rem; color: var(--body); font-size: .88rem; text-decoration: none; white-space: nowrap; }
-.deck-index a:hover { color: var(--red); text-decoration: underline; }
+.deck { width: min(100% - clamp(1.4rem, 6vw, 6rem), 72rem); margin-inline: auto; padding-block: clamp(.75rem, 2vw, 1.5rem) clamp(2.75rem, 5vw, 5rem); }
 .deck-chapter { display: grid; gap: clamp(.68rem, 1.7vw, 1.28rem); }
 .deck-chapter + .deck-chapter { margin-top: clamp(1.15rem, 3vw, 2.65rem); }
 .deck-chapter img { display: block; width: 100%; height: auto; background: var(--faint); box-shadow: 0 .24rem .9rem #1b0c201a; }
