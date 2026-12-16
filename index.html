@@ -14,11 +14,18 @@
 <body id="top">
   <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></symbol>
+    <symbol id="icon-down" viewBox="0 0 24 24"><path d="M12 5.5V18m-5-5 5 5 5-5"/></symbol>
     <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
     <symbol id="icon-record" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M6 12a6 6 0 0 1 6-6m6 6a6 6 0 0 1-6 6"/></symbol>
     <symbol id="icon-school" viewBox="0 0 24 24"><path d="M3 9h18L12 4 3 9Zm2 11h14M7 12v5m5-5v5m5-5v5"/></symbol>
     <symbol id="icon-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><ellipse cx="12" cy="12" rx="4" ry="9"/></symbol>
     <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 3c0 6-3 9-9 9 6 0 9 3 9 9 0-6 3-9 9-9-6 0-9-3-9-9Z"/></symbol>
+    <symbol id="icon-eye" viewBox="0 0 24 24"><path d="M2.5 12s3.3-5.5 9.5-5.5 9.5 5.5 9.5 5.5-3.3 5.5-9.5 5.5-9.5-5.5-9.5-5.5Z"/><circle cx="12" cy="12" r="2.4"/></symbol>
+    <symbol id="icon-route" viewBox="0 0 24 24"><circle cx="5" cy="17" r="2"/><circle cx="19" cy="7" r="2"/><path d="M7 17h3.5c2.5 0 4-1.8 4-4.5S15.5 7 17 7"/></symbol>
+    <symbol id="icon-voice" viewBox="0 0 24 24"><path d="M20.5 5H3.5v11H8v4l4.5-4h8V5Z"/><path d="M7.5 9h9m-9 3h5.5"/></symbol>
+    <symbol id="icon-layers" viewBox="0 0 24 24"><path d="m3 8 9-4 9 4-9 4-9-4Zm0 4 9 4 9-4m-18 4 9 4 9-4"/></symbol>
+    <symbol id="icon-flag" viewBox="0 0 24 24"><path d="M6 21V4m0 1c4-2.5 7 2.5 12 0v9c-5 2.5-8-2.5-12 0"/></symbol>
+    <symbol id="icon-step-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
   </svg>
 
   <a class="skip-link" href="#main">Skip to content</a>
@@ -42,7 +49,7 @@
         </div>
       </div>
       <a class="hero-next" href="#portfolio" aria-label="Go to Selected Works" aria-keyshortcuts="ArrowDown">
-        <kbd aria-hidden="true">↓</kbd>
+        <kbd aria-hidden="true"><svg class="icon"><use href="#icon-down"/></svg></kbd>
       </a>
     </section>
 
@@ -61,9 +68,11 @@
     </header>
 
     <section class="journey" id="portfolio" aria-labelledby="portfolio-title">
-      <div class="journey-heading shell">
-        <h2 id="portfolio-title">Selected Works</h2>
-        <a class="editorial-link" href="portfolio.html">Full Portfolio</a>
+      <div class="journey-intro">
+        <div class="journey-heading shell">
+          <h2 id="portfolio-title">Selected Works</h2>
+          <a class="editorial-link" href="portfolio.html">Full Portfolio</a>
+        </div>
       </div>
       <div id="journey-chapters" class="journey-chapters"></div>
     </section>
@@ -71,7 +80,7 @@
     <section class="cv shell" id="cv" aria-labelledby="cv-title">
       <div class="cv-heading">
         <div class="cv-title">
-          <img src="assets/hannah-sketch.png" alt="Hannah Kierszenbaum’s hand-drawn self-portrait" width="240" height="207" loading="lazy">
+          <img src="assets/hannah-portrait.webp" alt="Portrait of Hannah Kierszenbaum" width="503" height="674" loading="lazy">
           <h2 id="cv-title">Experience &amp; education</h2>
         </div>
         <a class="download outline" href="assets/hannah-kierszenbaum-cv.pdf" download><svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg> Download PDF</a>
@@ -156,14 +165,18 @@
   </footer>
 
   <dialog id="case-dialog" class="case-dialog" aria-labelledby="case-title">
-    <div class="case-dialog-header">
-      <div id="case-thumbnail" class="case-thumbnail"></div>
-      <h2 id="case-title"></h2>
-      <button class="icon-button" id="close-case" type="button" aria-label="Close case study" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
-    </div>
-    <div class="case-notes">
-      <ol id="case-story"></ol>
-      <a id="case-portfolio" class="editorial-link" href="portfolio.html">Full Portfolio</a>
+    <button class="icon-button case-close" id="close-case" type="button" aria-label="Close case study" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+    <div class="case-scroll">
+      <div class="case-dialog-header">
+        <div id="case-thumbnail" class="case-thumbnail"></div>
+        <h2 id="case-title"></h2>
+      </div>
+      <div class="case-notes">
+        <ol id="case-story" class="case-story" role="list"></ol>
+        <div class="case-footer">
+          <a id="case-portfolio" class="editorial-link" href="portfolio.html">Full Portfolio</a>
+        </div>
+      </div>
     </div>
   </dialog>
 </body>
