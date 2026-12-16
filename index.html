@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f3ea">
-  <meta name="description" content="Hannah Kierszenbaum’s portfolio and CV. Brand strategy, cultural marketing, and audience growth.">
+  <meta name="description" content="My portfolio and CV. I turn audience insight into positioning, creative direction, and campaigns.">
   <title>Hannah Kierszenbaum · Portfolio &amp; CV</title>
   <link rel="icon" href="assets/hannah-sketch.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
@@ -36,34 +36,40 @@
   </header>
 
   <main id="main">
-    <section class="hero shell" aria-labelledby="headline">
+    <section class="hero shell" id="intro" aria-labelledby="headline">
       <div class="hero-lead">
-        <p class="eyebrow">Brand strategy &amp; marketing</p>
         <h1 id="headline"><img src="assets/hannah-name.png" alt="Hannah Kierszenbaum" width="1842" height="195"></h1>
-        <p class="hero-tagline">Building brands from the <em>inside out.<img src="assets/handwritten-underline.png" alt="" width="490" height="43"></em></p>
-      </div>
-      <figure class="hero-portrait">
-        <img class="hero-photo" src="assets/hannah-portrait.webp" alt="Portrait of Hannah Kierszenbaum" width="503" height="674" fetchpriority="high">
-        <img class="hero-drawing" src="assets/hannah-sketch.png" alt="" width="240" height="207">
-      </figure>
-      <div class="hero-details">
-        <p class="hero-bio">I use audience insight to shape positioning, creative direction, and campaigns.</p>
-        <p class="hero-meta"><span>Los Angeles</span><span>6+ years of experience</span><span>Brown University</span></p>
+        <p class="hero-tagline">I build brands<br> from the <em>inside out.<img src="assets/handwritten-underline.png" alt="" width="490" height="43"></em></p>
         <div class="hero-actions">
-          <a class="editorial-link" href="#portfolio">Explore the portfolio</a>
-          <a class="editorial-link" href="#cv">Read my CV</a>
+          <a class="editorial-link" href="#portfolio">Selected Works</a>
+          <a class="editorial-link" href="#cv">My CV</a>
+        </div>
+      </div>
+      <div class="hero-collage" id="hero-collage">
+        <button class="collage-card collage-portrait" type="button" aria-expanded="false" aria-controls="hero-note" data-note="about">
+          <img src="assets/hannah-portrait.webp" alt="" width="503" height="674" fetchpriority="high">
+          <span>About me</span>
+        </button>
+        <button class="collage-card collage-sketch" type="button" aria-expanded="false" aria-controls="hero-note" data-note="approach">
+          <img src="assets/hannah-sketch.png" alt="" width="240" height="207">
+          <span>How I work</span>
+        </button>
+        <div class="hero-note" id="hero-note" hidden>
+          <p id="hero-note-text" aria-live="polite"></p>
+          <button class="icon-button" id="close-hero-note" type="button" aria-label="Close note"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
         </div>
       </div>
     </section>
 
     <section class="journey" id="portfolio" aria-labelledby="portfolio-title">
       <div class="journey-heading shell">
-        <h2 id="portfolio-title">Portfolio</h2>
-        <a class="editorial-link" href="portfolio.html">Full deck</a>
+        <h2 id="portfolio-title">Selected Works</h2>
+        <a class="editorial-link" href="portfolio.html">Full Portfolio</a>
       </div>
       <div id="journey-layout" hidden>
         <div class="journey-navigation">
           <nav id="journey-jumps" class="journey-jumps" aria-label="Jump to a case study"></nav>
+          <p class="journey-keyboard"><kbd>↑</kbd><kbd>↓</kbd> Move through my work</p>
         </div>
         <div id="journey-chapters" class="journey-chapters"></div>
       </div>
@@ -72,7 +78,7 @@
     <section class="cv shell" id="cv" aria-labelledby="cv-title">
       <div class="cv-heading">
         <div>
-          <p class="eyebrow">Curriculum vitae</p>
+          <p class="eyebrow">My CV</p>
           <h2 id="cv-title">Experience &amp; education</h2>
         </div>
         <a class="download outline" href="assets/hannah-kierszenbaum-cv.pdf" download><svg class="icon" aria-hidden="true"><use href="#icon-download"/></svg> Download PDF</a>
@@ -87,12 +93,12 @@
               <p class="entry-dates">Oct 2025 – Nov 2026</p>
             </div>
             <p class="job-role">Manager, Pop/Rock Marketing</p>
-            <ul>
-              <li><strong>Led brand and marketing strategy across about 15 projects</strong>, partnering with artists and management and aligning teams on label-wide campaigns.</li>
-              <li>Built 54 Ultra’s audience acquisition strategy. The artist grew <strong>from 1.9M to 20M+ monthly Spotify listeners</strong> in under nine months and generated 154M+ global streams.</li>
-              <li>Developed positioning and pitches that secured <strong>VEVO DSCVR Artists to Watch 2027</strong> selections for 54 Ultra and Devon Again.</li>
-              <li>Co-managed Olivia Rodrigo’s multimillion-dollar third-album campaign, which reached <strong>No. 1 on the Billboard 200</strong>, 4.22B+ global streams, and 1.98M+ US album-equivalent units.</li>
-              <li>Developed and presented <strong>LE SSERAFIM’s 2027 brand expansion proposal</strong> to senior Korean management, bringing US consumer insights into global creative planning.</li>
+            <ul class="cv-highlights" role="list">
+              <li>I <strong>led brand and marketing strategy across about 15 projects</strong>, partnering with artists and management and aligning teams on label-wide campaigns.</li>
+              <li>I built 54 Ultra’s audience acquisition strategy. The artist grew <strong>from 1.9M to 20M+ monthly Spotify listeners</strong> in under nine months and generated 154M+ global streams.</li>
+              <li>I developed positioning and pitches that secured <strong>VEVO DSCVR Artists to Watch 2027</strong> selections for 54 Ultra and Devon Again.</li>
+              <li>I co-managed Olivia Rodrigo’s multimillion-dollar third-album campaign, which reached <strong>No. 1 on the Billboard 200</strong>, 4.22B+ global streams, and 1.98M+ US album-equivalent units.</li>
+              <li>I developed and presented <strong>LE SSERAFIM’s 2027 brand expansion proposal</strong> to senior Korean management, bringing US consumer insights into global creative planning.</li>
             </ul>
           </article>
           <article class="cv-entry">
@@ -107,10 +113,10 @@
               <li>Marketing Coordinator (2022–2024)</li>
               <li>Finance Assistant (2020–2022)</li>
             </ul>
-            <ul>
-              <li>Developed <strong>Sienna Spiro’s foundational positioning and eight-pillar artist identity</strong> across content, visual direction, fashion, live performance, and community.</li>
-              <li>Conceived a UK vintage-cinema EP launch, championed brand-aligned partnerships, and led cross-functional marketing through growth to <strong>7.8M+ monthly Spotify listeners</strong>.</li>
-              <li>Led general-market strategy and the campaign for Josiah Queen’s <em>Mt. Zion</em>, which reached <strong>No. 1 on Billboard’s Top Christian Albums chart</strong>, with 647M+ global streams and 23 Spotify Viral 50 placements across 19 countries.</li>
+            <ul class="cv-highlights" role="list">
+              <li>I developed <strong>Sienna Spiro’s foundational positioning and eight-pillar artist identity</strong> across content, visual direction, fashion, live performance, and community.</li>
+              <li>I conceived a UK vintage-cinema EP launch, championed brand-aligned partnerships, and led cross-functional marketing through growth to <strong>7.8M+ monthly Spotify listeners</strong>.</li>
+              <li>I led general-market strategy and the campaign for Josiah Queen’s <em>Mt. Zion</em>, which reached <strong>No. 1 on Billboard’s Top Christian Albums chart</strong>, with 647M+ global streams and 23 Spotify Viral 50 placements across 19 countries.</li>
             </ul>
           </article>
         </div>
@@ -158,17 +164,14 @@
 
   <dialog id="case-dialog" class="case-dialog" aria-labelledby="case-title">
     <div class="case-dialog-header">
+      <div id="case-thumbnail" class="case-thumbnail"></div>
       <h2 id="case-title"></h2>
       <button class="icon-button" id="close-case" type="button" aria-label="Close case study" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
     </div>
-    <figure class="case-figure">
-      <div id="case-art" class="case-art"></div>
-      <figcaption class="case-caption">
-        <p id="case-summary"></p>
-        <p><strong id="case-result"></strong></p>
-        <a id="case-portfolio" class="editorial-link" href="portfolio.html">Full deck chapter</a>
-      </figcaption>
-    </figure>
+    <div class="case-notes">
+      <ol id="case-story"></ol>
+      <a id="case-portfolio" class="editorial-link" href="portfolio.html">Full Portfolio</a>
+    </div>
   </dialog>
 </body>
 </html>
