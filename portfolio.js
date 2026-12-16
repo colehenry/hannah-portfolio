@@ -30,132 +30,53 @@ const cases = {
     name: "Sienna Spiro",
     first: 4,
     last: 9,
-    category: "Artist positioning",
-    story: {
-      title: "Find the emotion people share.",
-      text: "Sienna’s listeners were already singing through heartbreak together. That shared release became the starting point for a brand built around her voice, her honesty, and an aesthetic her team could carry into every decision.",
-      slide: 6,
-    },
-    summary: "Sienna arrived at Capitol with a voice people recognized from TikTok covers. The challenge was giving listeners a reason to follow her into original music.",
-    beats: [
-      {
-        label: "The insight",
-        title: "Vulnerability is communal.",
-        text: "Young fans were finding release in singing together and sharing lyrics. That insight put emotional honesty and the power of Sienna’s voice at the center of her artist identity.",
-        slide: 7,
-      },
-      {
-        label: "The work",
-        title: "Make every touchpoint feel like her.",
-        text: "“Mod Meets Modern” gave the team a shared language. It carried through stripped-back production, fashion partnerships, and a UK EP launch in a vintage cinema, down to the embroidered ties for fans.",
-        slide: 8,
-      },
-    ],
-    outcomeLabel: "Outcome",
-    result: "7.8M+ monthly listeners",
-    outcome: "Sienna reached 7.8M+ monthly Spotify listeners during Hannah’s tenure. The “Mod Meets Modern” positioning gave her team a brand they could build on as her audience grew.",
+    slide: 6,
+    palette: "linen",
+    caption: "Built Sienna’s positioning around the emotion her fans shared.",
+    impact: "7.8M+ monthly Spotify listeners.",
+    detailSlide: 7,
+    detail: "“Mod Meets Modern” gave the team a visual direction for everything from live shows to fashion partnerships.",
   },
   "le-sserafim": {
     name: "LE SSERAFIM",
     first: 10,
     last: 14,
-    category: "Global brand strategy",
-    story: {
-      title: "Find a way in for new audiences.",
-      text: "The members’ personalities gave US fans reasons to connect beyond the music. Hannah turned those signals into a global strategy, with a different entry point for each member and one identity holding the group together.",
-      slide: 13,
-    },
-    summary: "The US team usually adapted creative after it had been developed in Korea. Hannah saw an opening to bring what American fans cared about into global planning earlier.",
-    beats: [
-      {
-        label: "The insight",
-        title: "Personality transcends language.",
-        text: "At the group’s Los Angeles show, the members’ distinct personalities came through in their exchanges between songs. Fan conversations pointed to shared interests that could bring new audiences into the group’s world.",
-        slide: 12,
-      },
-      {
-        label: "The proposal",
-        title: "Five identities, one global brand.",
-        text: "Each member had a way into a different community, from fashion and fitness to wellness, gaming, and pop culture. The group’s existing idea of fearlessness connected them.",
-        slide: 14,
-      },
-    ],
-    outcomeLabel: "What took shape",
-    result: "A 54-slide strategy for 2027",
-    outcome: "Hannah initiated the proposal, developed its positioning and visual direction, and presented it to senior Korean management to inform global brand planning.",
+    slide: 13,
+    palette: "ink",
+    impact: "Presented a US-informed positioning proposal to Korean leadership for 2027 planning.",
+    detailSlide: 14,
+    detail: "The proposal mapped each member to interests fans already shared, from fashion and wellness to gaming and pop culture.",
   },
   "54-ultra": {
     name: "54 Ultra",
     first: 15,
     last: 18,
-    category: "Audience growth",
-    story: {
-      title: "Give new listeners somewhere to go.",
-      text: "A dance collaboration could bring people in. The challenge was to give them a reason to stay, using a release sequence that put 54 Ultra’s bilingual songwriting and soulful catalog within reach.",
-      slide: 17,
-    },
-    summary: "Viral TikTok sounds had already brought listeners to 54 Ultra. His bilingual songwriting and Puerto Rican and Dominican roots offered a deeper way into his music.",
-    beats: [
-      {
-        label: "The insight",
-        title: "Romance knows no borders.",
-        text: "The music already felt easy to connect with. Hannah saw an opportunity to make the roots of that sound more visible through the artist’s English and Spanish songwriting.",
-        slide: 16,
-      },
-      {
-        label: "The work",
-        title: "Give new listeners somewhere to go.",
-        text: "Hannah advocated for Spotify attribution on the ANOTR collaboration “Talk To You,” then used releases like “Tell Me” and “Honeymoon” to bring new listeners deeper into the catalog.",
-        slide: 18,
-      },
-    ],
-    outcomeLabel: "Outcome",
-    result: "1.9M to 20M+ monthly listeners",
-    outcome: "54 Ultra reached 20M+ monthly Spotify listeners in under nine months and generated 154M+ global streams. Hannah’s pitch helped secure a VEVO DSCVR Artists to Watch 2027 selection.",
+    slide: 17,
+    palette: "oxblood",
+    caption: "Turned a dance collaboration into a path to the artist’s bilingual catalog.",
+    impact: "1.9M to 20M+ monthly Spotify listeners in under nine months.",
+    detailSlide: 18,
+    detail: "After advocating for Spotify attribution on the ANOTR collaboration, Hannah sequenced new releases to introduce listeners to the artist’s own sound.",
   },
   "devon-again": {
     name: "Devon Again",
     first: 19,
     last: 20,
-    category: "Community development",
-    story: {
-      title: "Give the community a language of its own.",
-      text: "“Up gross & personal” put words to the quality that Devon Again’s fans already recognized. It became a creative direction artists, teams, and partners could use without losing the honesty that drew the audience in.",
-      slide: 20,
-    },
-    summary: "Devon Again’s music and online presence gave fans permission to be weird. Hannah turned that feeling into an idea the artist’s team and partners could use.",
-    beats: [
-      {
-        label: "The positioning",
-        title: "Up gross & personal.",
-        text: "The phrase captured the visceral honesty in Devon’s work. It gave internal teams, external partners, and fan-facing initiatives a creative direction grounded in how Devon already showed up.",
-      },
-    ],
-    outcomeLabel: "Outcome",
-    result: "40 tour dates with Olivia Rodrigo",
-    outcome: "Devon supported 40 dates of Olivia Rodrigo’s US tour, was selected for VEVO DSCVR Artists to Watch 2027 following Hannah’s pitch, and appeared in Vans’ 2026 holiday campaign.",
+    slide: 20,
+    palette: "rose",
+    caption: "Made “up gross & personal” a creative direction that teams and partners could use.",
+    impact: "VEVO DSCVR Artist to Watch and 40 tour dates with Olivia Rodrigo.",
+    detail: "Hannah turned the honesty fans already recognized into a shared direction for the team, partners, and fan-facing work.",
   },
   "olivia-rodrigo": {
     name: "Olivia Rodrigo",
     first: 21,
     last: 22,
-    category: "Campaign leadership",
-    story: {
-      title: "Carry the idea through a global launch.",
-      text: "For Olivia Rodrigo’s third album, the work was coordinating the people and decisions behind a global release so the campaign could land together across teams.",
-      slide: 22,
-    },
-    summary: "For Olivia Rodrigo’s third album, Hannah co-managed a multimillion-dollar campaign with teams working across a global label.",
-    beats: [
-      {
-        label: "The work",
-        title: "Delivering at scale.",
-        text: "Hannah coordinated cross-functional teams and integrated marketing execution across the campaign, bringing the moving parts of a global release together.",
-      },
-    ],
-    outcomeLabel: "Outcome",
-    result: "No. 1 on the Billboard 200",
-    outcome: "The album campaign reached 4.22B+ global streams and 1.98M+ US album-equivalent units.",
+    slide: 22,
+    palette: "midnight",
+    caption: "Co-managed Olivia’s third-album launch.",
+    impact: "No. 1 on the Billboard 200.",
+    detail: "The campaign spanned a global label and reached 4.22B+ global streams and 1.98M+ US album-equivalent units.",
   },
 };
 
@@ -193,27 +114,11 @@ function slideArt(number, sizes) {
 }
 
 function initializeJourney(journey) {
+  const section = journey.closest(".journey");
   const collection = journey.querySelector("#journey-chapters");
   const jumps = journey.querySelector("#journey-jumps");
-  const stage = journey.querySelector("#journey-visual");
-  const wide = window.matchMedia("(min-width: 53.01rem)");
   const jumpLinks = new Map();
   let activeId;
-
-  function showArtwork(id) {
-    if (!wide.matches || stage.dataset.chapter === id) return;
-    const { slide } = cases[id].story;
-    const image = slideArt(slide, "(max-width: 1120px) 60vw, 820px");
-    image.loading = "eager";
-    image.alt = slides[slide - 1][0];
-    image.classList.add("journey-art-in");
-    image.decode().catch(() => {}).then(() => {
-      if (activeId === id && wide.matches) {
-        stage.dataset.chapter = id;
-        stage.replaceChildren(image);
-      }
-    });
-  }
 
   function selectChapter(id) {
     if (id === activeId) return;
@@ -223,14 +128,14 @@ function initializeJourney(journey) {
     if (jump.offsetLeft < jumps.scrollLeft || jump.offsetLeft + jump.offsetWidth > jumps.scrollLeft + jumps.clientWidth) {
       jumps.scrollLeft = jump.offsetLeft;
     }
+    section.dataset.palette = cases[id].palette;
     activeId = id;
-    showArtwork(id);
   }
 
   const currentChapter = new IntersectionObserver((entries) => {
     const current = entries.find((entry) => entry.isIntersecting);
     if (current) selectChapter(current.target.id);
-  }, { rootMargin: "-34% 0px -48% 0px" });
+  }, { rootMargin: "-44% 0px -55% 0px" });
 
   for (const [id, item] of Object.entries(cases)) {
     const jump = makeElement("a", null, item.name);
@@ -240,25 +145,27 @@ function initializeJourney(journey) {
 
     const chapter = makeElement("article", "journey-chapter");
     chapter.id = id;
-    const title = makeElement("h3", null, item.story.title);
+    const figure = makeElement("figure", "journey-figure");
+    const art = slideArt(item.slide, "(max-width: 740px) 94vw, 76rem");
+    art.alt = slides[item.slide - 1][0];
+    art.className = "journey-art";
+
+    const copy = makeElement("figcaption", "journey-caption");
+    const title = makeElement("h3", null, item.name);
     title.id = `${id}-heading`;
     chapter.setAttribute("aria-labelledby", title.id);
-    const art = slideArt(item.story.slide, "92vw");
-    art.alt = slides[item.story.slide - 1][0];
-    art.className = "journey-inline-art";
-    const read = makeElement("a", "text-link journey-read", "Read case study");
+
+    const description = makeElement("p", null, item.caption);
+    if (item.caption) description.append(" ");
+    description.append(makeElement("strong", null, item.impact));
+    const read = makeElement("a", "editorial-link", "Case study");
     read.href = `portfolio.html#${id}`;
     read.dataset.case = id;
-    read.setAttribute("aria-label", `Read case study: ${item.name}`);
+    read.setAttribute("aria-label", `Case study: ${item.name}`);
 
-    chapter.append(
-      makeElement("p", "eyebrow", `${item.name} · ${item.category}`),
-      title,
-      makeElement("p", "journey-copy", item.story.text),
-      art,
-      makeElement("p", "journey-result", item.result),
-      read,
-    );
+    copy.append(title, description, read);
+    figure.append(art, copy);
+    chapter.append(figure);
     collection.append(chapter);
     currentChapter.observe(chapter);
   }
@@ -272,64 +179,38 @@ function initializeJourney(journey) {
       document.getElementById(linkedChapter).scrollIntoView({ behavior: "instant" });
     });
   }
-  wide.addEventListener("change", () => showArtwork(activeId));
 }
 
 function initializeStories(dialog) {
-  const category = dialog.querySelector("#case-category");
   const title = dialog.querySelector("#case-title");
+  const art = dialog.querySelector("#case-art");
   const summary = dialog.querySelector("#case-summary");
-  const photo = dialog.querySelector("#case-photo");
-  const beats = dialog.querySelector("#case-beats");
-  const outcomeLabel = dialog.querySelector("#case-outcome-label");
   const result = dialog.querySelector("#case-result");
-  const outcome = dialog.querySelector("#case-outcome");
-  const outcomeSection = dialog.querySelector(".story-outcome");
   const portfolio = dialog.querySelector("#case-portfolio");
-  const motion = new IntersectionObserver((entries, observer) => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      entry.target.classList.add("is-visible");
-      observer.unobserve(entry.target);
-    }
-  }, { root: dialog, threshold: 0.14 });
   let opener;
 
   function openStory(id, link) {
     const item = cases[id];
     opener = link;
-    category.textContent = item.category;
     title.textContent = item.name;
-    summary.textContent = item.summary;
-    photo.src = `assets/cases/${id}.webp`;
-    outcomeLabel.textContent = item.outcomeLabel;
-    result.textContent = item.result;
-    outcome.textContent = item.outcome;
+    summary.textContent = item.detail;
+    result.textContent = item.impact;
     portfolio.href = link.href;
 
-    const sections = item.beats.map((beat) => {
-      const section = makeElement("section", "story-beat");
-      const copy = makeElement("div", "story-beat-copy");
-      copy.append(
-        makeElement("p", "eyebrow", beat.label),
-        makeElement("h3", null, beat.title),
-        makeElement("p", "story-beat-text", beat.text),
-      );
-      section.append(copy);
-      if (beat.slide) {
-        const image = slideArt(beat.slide, "(max-width: 640px) 88vw, 530px");
-        image.alt = slides[beat.slide - 1][0];
-        section.append(image);
-      }
-      return section;
-    });
-    motion.disconnect();
-    beats.replaceChildren(...sections);
-    outcomeSection.classList.remove("is-visible");
+    let image;
+    if (item.detailSlide) {
+      image = slideArt(item.detailSlide, "(max-width: 780px) 91vw, 850px");
+      image.alt = slides[item.detailSlide - 1][0];
+    } else {
+      image = new Image(520, 283);
+      image.className = "case-photo";
+      image.alt = "";
+      image.src = `assets/cases/${id}.webp`;
+    }
+    image.loading = "eager";
+    art.replaceChildren(image);
     dialog.showModal();
     dialog.scrollTop = 0;
-    sections.forEach((section) => motion.observe(section));
-    motion.observe(outcomeSection);
   }
 
   document.querySelectorAll("[data-case]").forEach((link) => {
