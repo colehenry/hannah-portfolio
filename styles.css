@@ -208,6 +208,7 @@ button:disabled { cursor: default; }
 .cv-icon { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; background: var(--faint); color: var(--red); border-radius: 50%; }
 .cv-entry, .cv-detail { border-top: 1px solid var(--line); padding: 1rem 0 1.15rem; }
 .entry-heading { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: start; gap: .65rem; }
+.entry-heading > .cv-icon { align-self: center; }
 .cv-grid h4 { font: 400 2rem/1.05 var(--serif); }
 .brown-education { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .65rem; color: var(--brown); }
 .brown-education span { font: 700 .875rem/1.2 var(--sans); }
